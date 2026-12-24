@@ -1,0 +1,35 @@
+{
+  "name": "cube-state-validator",
+  "version": "0.1.0",
+  "description": "Validate the physical solvability of 2x2, 3x3, and 4x4 cube sticker states.",
+  "license": "MIT",
+  "type": "module",
+  "homepage": "https://cubeundo.com/",
+  "repository": "https://github.com/cubeundo/cube-state-validator",
+  "bugs": {
+    "url": "https://github.com/cubeundo/cube-state-validator/issues"
+  },
+  "keywords": [
+    "cube-validator",
+    "speedcube",
+    "twisty-puzzle",
+    "2x2",
+    "3x3",
+    "4x4"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node --test tests/validator.test.mjs"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "typescript": "5.9.3"
+  }
+}
