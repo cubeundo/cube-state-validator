@@ -5,7 +5,10 @@
   "license": "MIT",
   "type": "module",
   "homepage": "https://cubeundo.com/",
-  "repository": "https://github.com/cubeundo/cube-state-validator",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cubeundo/cube-state-validator.git"
+  },
   "bugs": {
     "url": "https://github.com/cubeundo/cube-state-validator/issues"
   },
@@ -23,7 +26,11 @@
       "import": "./dist/index.js"
     }
   },
-  "files": ["dist", "README.md", "LICENSE"],
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "test": "node --test tests/validator.test.mjs"
